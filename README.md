@@ -10,3 +10,4 @@ I'll add a short write-up and code for each lab I finish.
 |---|---|---|---|
 | 1 | Python Basics (LabEx) | Launching the interpreter, variables, `print()`, `input()`, exiting Python | [01_basics.py](01_basics.py) |
 | 2 | User Input | Getting user input, storing it in variables, printing multiple values | [02_name_input.py](02_name_input.py) |
+| 3 | Patient Intake Form | Healthcare-themed check-in: collecting input, converting types, calculating BMI, formatted output | [03_patient_intake.py](03_patient_intake.py) |
